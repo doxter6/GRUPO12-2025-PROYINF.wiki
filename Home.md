@@ -1,1 +1,3 @@
-Welcome to the GRUPO12-2025-PROYINF wiki!
+# Wiki Proyecto Grupo 12
+***
+Avances y desarrollo del proyecto:
