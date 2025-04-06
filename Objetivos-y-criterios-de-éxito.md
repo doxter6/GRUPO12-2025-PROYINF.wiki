@@ -1,11 +1,11 @@
 El proyecto en el cual estamos trabajando tiene como objetivo crear una solución amigable y practica para los profesores y alumnos, para que puedan desarrollar ensayos PAES de manera efectiva, donde los profesores puedan evaluar todo el desarrollo y preparación de sus alumnos. Para ello crearemos una aplicación móvil/web que permita resolver aquellas necesidades, con una interfaz intuitiva que permita que buen uso de esta, sobre todo sacar máximo partido a los útiles que se les otorgaran a los usuarios finales.
 Los objetivos del trabajo son:
 
-** Objetivo General: 
+[*] Objetivo General: 
 Desarrollar una plataforma web/móvil accesible para que los estudiantes de la Red SIP de Colegios realicen ensayos PAES, con herramientas de seguimiento para docentes y análisis institucional.
 
 
-** Objetivos:
+[*] Objetivos:
 
 - Implementación de API's institucionales y cookies (Google Workspace, datos de alumnos)
   Criterio de éxito: 100% de autentificaciones exitosas y sincronización de datos sin errores
