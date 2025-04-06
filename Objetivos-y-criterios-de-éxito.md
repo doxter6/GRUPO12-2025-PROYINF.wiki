@@ -1,7 +1,22 @@
-El proyecto en el cual estamos trabajando tiene como objetivo crear una solucion amigable y practica para los profesores y alumnos, para que se puedan desarrollar ensayos PAES de manera efectiva, donde los profesores puedan evaluar todo el desarrollo y preparacion de sus alumnos. Para ello crearemos una aplicacion web que permita resolver aquellas necesidades, con una interfaz intuitiva que permita que buen uso de esta, sobre todo sacar maximo partido a los utiles que se le otorgaran a los usuarios finales.
+El proyecto en el cual estamos trabajando tiene como objetivo crear una solución amigable y practica para los profesores y alumnos, para que puedan desarrollar ensayos PAES de manera efectiva, donde los profesores puedan evaluar todo el desarrollo y preparación de sus alumnos. Para ello crearemos una aplicación móvil/web que permita resolver aquellas necesidades, con una interfaz intuitiva que permita que buen uso de esta, sobre todo sacar máximo partido a los útiles que se les otorgaran a los usuarios finales.
 Los objetivos del trabajo son:
 
-* Desarrollar una aplicacion web para la creacion y desarrollo de ensayos PAES, en el que los profesores puedan atender a los alumnos mediante un foro.
-* Implementacion de optimizaciones como cookies y api's para un mejor manejo y optimizacion de la aplicacion.
-* Implementacion de una base de datos como banco de preguntas en la cual los profesores puedan crear, aportar y revisar preguntas.
-* Creacion de una vista intuitiva y amigable para tanto los profesores como alumnos.
+* Objetivo General: 
+Desarrollar una plataforma web/móvil accesible para que los estudiantes de la Red SIP de Colegios realicen ensayos PAES, con herramientas de seguimiento para docentes y análisis institucional.
+
+
+* Objetivos:
+
+- Implementación de API's institucionales y cookies (Google Workspace, datos de alumnos)
+  Criterio de éxito: 100% de autentificaciones exitosas y sincronización de datos sin errores
+
+- Implementación de una base de datos como banco de preguntas para su posterior utilización en ensayos.
+  Los docentes pueden utilizar sin problemas las preguntas existentes en los ensayos que vayan creando.
+
+- Diseño intuitivo para alumnos (entre 12 y 18 años app) y docentes
+  Criterio de éxito: Cerca de un 85-90% califica la plataforma como "fácil de usar" (encuestas post-implementación)
+
+- Garantizar la compatibilidad con dispositivos ChromeOS
+  Criterio de éxito: 100% de funcionalidades en ChromeOS.
+
+
