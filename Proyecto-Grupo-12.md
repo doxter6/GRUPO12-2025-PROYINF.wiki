@@ -1,1 +1,0 @@
-# Wiki del proyecto Grupo 12
