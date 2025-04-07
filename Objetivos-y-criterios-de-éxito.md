@@ -8,15 +8,15 @@ Desarrollar una plataforma web/móvil accesible para que los estudiantes de la R
 [*] Objetivos:
 
 - Implementación de API's institucionales y cookies (Google Workspace, datos de alumnos)
-  Criterio de éxito: 100% de autentificaciones exitosas y sincronización de datos sin errores
+  - Criterio de éxito: 100% de autentificaciones exitosas y sincronización de datos sin errores
 
 - Implementación de una base de datos como banco de preguntas para su posterior utilización en ensayos.
-  Los docentes pueden utilizar sin problemas las preguntas existentes en los ensayos que vayan creando.
+  - Criterio de éxito: Los docentes pueden utilizar sin problemas las preguntas existentes en los ensayos que vayan creando.
 
 - Diseño intuitivo para alumnos (entre 12 y 18 años app) y docentes
-  Criterio de éxito: Cerca de un 85-90% califica la plataforma como "fácil de usar" (encuestas post-implementación)
+  - Criterio de éxito: Cerca de un 85-90% califica la plataforma como "fácil de usar" (encuestas post-implementación)
 
 - Garantizar la compatibilidad con dispositivos ChromeOS
-  Criterio de éxito: 100% de funcionalidades en ChromeOS.
+  - Criterio de éxito: 100% de funcionalidades en ChromeOS.
 
 
