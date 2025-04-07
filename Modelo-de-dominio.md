@@ -26,27 +26,27 @@ Encargado de gestionar las preguntas que serán seleccionadas para los ensayos, 
 
 ------------------------------------------------------------------
 Alumno-Docente
-Uno o muchos alumnos cursan con un docente.
-Un docente esta a cargo de un curso que contiene varios alumnos.
+* Uno o muchos alumnos cursan con un docente.
+* Un docente esta a cargo de un curso que contiene varios alumnos.
 
 Alumno-Ensayo
-Uno o muchos alumnos pueden realizar uno o muchos ensayos.
-Un alumno puede realizar ensayos de varias categorías.
+* Uno o muchos alumnos pueden realizar uno o muchos ensayos.
+* Un alumno puede realizar ensayos de varias categorías.
 
 Docente-Ensayo
-Un docente crea un ensayo.
-Un docente puede crear varios ensayos para cursos distintos.
+* Un docente crea un ensayo.
+* Un docente puede crear varios ensayos para cursos distintos.
 
 Ensayo-Visualizador
-Un ensayo o varios ensayos pueden analizarse por el visualizador.
-El visualizador analiza los resultados obtenidos por los alumnos en los ensayos, dando así un promedio de este.
+* Un ensayo o varios ensayos pueden analizarse por el visualizador.
+* El visualizador analiza los resultados obtenidos por los alumnos en los ensayos, dando así un promedio de este.
 
 Ensayo-Pregunta
-Un ensayo contiene muchas preguntas.
-Un ensayo administra varias preguntas de una asignatura y estas pueden ser elegidas según si categoría.
+* Un ensayo contiene muchas preguntas.
+* Un ensayo administra varias preguntas de una asignatura y estas pueden ser elegidas según si categoría.
 
 Pregunta-Departamento
-Un departamento administra las preguntas.
+* Un departamento administra las preguntas.
 
 
 
