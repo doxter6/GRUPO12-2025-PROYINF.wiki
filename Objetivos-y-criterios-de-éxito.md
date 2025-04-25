@@ -1,22 +1,30 @@
-El proyecto en el cual estamos trabajando tiene como objetivo crear una solución amigable y practica para los profesores y alumnos, para que puedan desarrollar ensayos PAES de manera efectiva, donde los profesores puedan evaluar todo el desarrollo y preparación de sus alumnos. Para ello crearemos una aplicación móvil/web que permita resolver aquellas necesidades, con una interfaz intuitiva que permita que buen uso de esta, sobre todo sacar máximo partido a los útiles que se les otorgaran a los usuarios finales.
-Los objetivos del trabajo son:
+El proyecto en el que estamos trabajando tiene como objetivo crear una solución práctica y sencilla tanto para docentes como para estudiantes, que les ayude a realizar ensayos PAES de manera más fácil y efectiva. Lo que se busca es facilitar a los profesores la evaluación de cómo van sus alumnos en su preparación, usando herramientas que sean fáciles de usar y accesibles. 
 
-[*] Objetivo General: 
-Desarrollar una plataforma web/móvil accesible para que los estudiantes de la Red SIP de Colegios realicen ensayos PAES, con herramientas de seguimiento para docentes y análisis institucional.
+Para lograr esto, vamos a diseñar una aplicación web y móvil con una interfaz clara e intuitiva. Pensamos en que los usuarios finales —sobre todo estudiantes y docentes— puedan usarla sin complicaciones, aprovechando al máximo las funciones que ofrece para facilitar su trabajo y estudio.
 
+Los objetivos del proyecto son los siguientes:
 
-[*] Objetivos:
+## Objetivo General
+Desarrollar una plataforma web accesible y responsiva que permita a los estudiantes de la Red SIP rendir ensayos PAES en línea, ofreciendo al mismo tiempo a los docentes herramientas para el seguimiento del progreso estudiantil y a los directivos instrumentos de análisis que apoyen la toma de decisiones en el ámbito educativo. Con ello, se busca contribuir a la preparación académica de los estudiantes y a la mejora continua de los aprendizajes institucionales
 
-- Implementación de API's institucionales y cookies (Google Workspace, datos de alumnos)
-  - Criterio de éxito: 100% de autentificaciones exitosas y sincronización de datos sin errores
+### Objetivos
 
-- Implementación de una base de datos como banco de preguntas para su posterior utilización en ensayos.
-  - Criterio de éxito: Los docentes pueden utilizar sin problemas las preguntas existentes en los ensayos que vayan creando.
+* Facilitar el acceso de los estudiantes a ensayos personalizados según su curso y colegio, utilizando sus cuentas institucionales.
 
-- Diseño intuitivo para alumnos (entre 12 y 18 años app) y docentes
-  - Criterio de éxito: Cerca de un 85-90% califica la plataforma como "fácil de usar" (encuestas post-implementación)
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Criterio de éxito:_ Los estudiantes logran acceder al sistema y visualizar correctamente sus ensayos asignados, en al menos un 98% de los casos.
 
-- Garantizar la compatibilidad con dispositivos ChromeOS
-  - Criterio de éxito: 100% de funcionalidades en ChromeOS.
+* Proveer a los docentes herramientas que les permitan construir y asignar ensayos a partir de un banco de preguntas organizado por asignatura, eje temático y habilidad.
 
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Criterio de éxito:_ El 85% de los docentes puede crear y asignar ensayos sin requerir asistencia técnica.
 
+* Permitir a los docentes revisar el rendimiento de sus estudiantes a través de reportes por ensayo, curso y habilidades evaluadas.
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Criterio de éxito:_ El 100% de los ensayos completados genera reportes con los datos requeridos por los docentes.
+
+* Asegurar la compatibilidad de la plataforma con dispositivos utilizados en la Red SIP, especialmente los Chromebooks.
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Criterio de éxito:_ Todas las funcionalidades principales operan correctamente en dispositivos con ChromeOS.
+
+* Permitir la integración con el ecosistema institucional existente para evitar duplicación de datos y garantizar trazabilidad académica.
+
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; _Criterio de éxito:_  La plataforma se integra con éxito a través de APIs institucionales y es capaz de recibir y exponer datos relevantes de usuarios y resultados.
