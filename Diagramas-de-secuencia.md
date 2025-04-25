@@ -1,10 +1,10 @@
 ## Diagrama de Secuencia H001
-![H001 - Diagrama de Secuencia](https://github.com/user-attachments/assets/f7b483b2-f661-47f5-8499-ebdf72fa7590)
+![H001 - Diagrama de Secuencia](https://github.com/user-attachments/assets/d9446639-d1fb-40d0-a6ca-93db8dda310a)
 
 
 ## Diagrama de Secuencia H002
-![H002 - Diagrama de Secuencia](https://github.com/user-attachments/assets/6eea7874-f733-4b28-9ff8-20b73f634889)
+![H002 - Diagrama de Secuencia](https://github.com/user-attachments/assets/5a402876-a7e8-414e-a8ff-97eb5dc5ada4)
 
 
 ## Diagrama de Secuencia H003
-![H003 - Diagrama de Secuencia](https://github.com/user-attachments/assets/9921f16b-51b8-4087-8e5c-76e3f9a98c52)
+![H003 - Diagrama de Secuencia](https://github.com/user-attachments/assets/93ff1170-a758-45ff-b081-78557b665a26)
