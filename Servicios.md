@@ -119,7 +119,7 @@ http://localhost:3001/api
 ```
 
 *Status: 400 - Formato Incorrecto/Falta de Atributos*
-````json
+```json
 { error: 'Datos inválidos o incompletos' }
 ```
 
@@ -391,7 +391,7 @@ http://localhost:3001/api
 ```
 
 *Status: 400 - Formato Incorrecto/Falta de Atributos*
-````json
+```json
 { error: error.message }
 ```
 
